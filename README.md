@@ -6,6 +6,13 @@ Se implementa el endpoint de transcripción de audio a texto junto con su flujo 
 - Dependencia de validación de archivos de audio (extensión, archivo vacío y tamaño máximo).
 - Servicio de transcripción, manejo de archivos temporales y organización por módulos/rutas.
 
+### Logger
+
+Se configura el logger con 3 handlers:
+-consola
+-log general de nivel INFO
+-log de errores de nível ERROR
+
 ### Pendiente
 
-Configurar el logger para que se visualice o guarde logs de bajo nível
+Alternar colores en el handler de la consola para facilitar la lectura

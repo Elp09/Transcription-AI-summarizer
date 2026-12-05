@@ -5,7 +5,13 @@ class Settings(BaseSettings):
     WHISPER_DEVICE: str = "cpu"
     WHISPER_COMPUTE: str = "int8"
     WHISPER_BEAMSIZE: int = 5
+
     MAX_AUDIO_SIZE_MB: int = 25
+
+    LOGGING_LEVEL: str = "INFO"
+    LOGGING_DIR: str = "logs"
+
+    
 
     model_config = SettingsConfigDict(
         env_file=".env",
